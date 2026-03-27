@@ -1,16 +1,95 @@
-## Hi there 👋
+👋 Hi, I'm Avinash Karandekar
 
-<!--
-**karandekaravi29/karandekaravi29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Cyber Security Enthusiast | VAPT | Bug Bounty Hunter | SOC Analyst**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ 🧑‍💻 About Me
+
+I am a passionate **Cyber Security professional** currently pursuing a **B.Tech in Cyber Security**.
+I specialize in identifying vulnerabilities, securing systems, and understanding how attackers think.
+
+💡 I believe:
+
+> "Security is not a product, it's a process."
+
+I’m constantly learning, practicing, and improving my skills in real-world scenarios like **penetration testing, bug bounty hunting, and SOC operations**.
+
+---
+
+ 🔥 What I Do
+
+* 🔍 Web Application Penetration Testing (WAPT)
+* 🛡️ Vulnerability Assessment & Penetration Testing (VAPT)
+* 🚨 SOC Monitoring & Incident Analysis
+* 🌐 Networking & Security Analysis
+* 🐞 Bug Bounty Hunting
+* ⚠️ OWASP Top 10 Security Testing
+
+---
+
+## 🛠️ Skills & Technologies
+
+💻 Programming & Scripting
+
+* Python
+* JavaScript
+* Java
+  🌐 Web Technologies
+
+* HTML
+* CSS
+* MySQL
+
+🔐 Cybersecurity Tools & Concepts
+
+* Burp Suite
+* Nmap
+* Wireshark
+* Metasploit
+* OWASP Top 10
+* SIEM Basics
+* Network Security
+
+---
+
+## 📜 Certifications
+
+* IBM Cyber Security
+* Cybrary Cyber Security
+* HP Certification
+* India AI
+* Great Learning
+
+---
+
+💼 Experience
+
+**Cyber Security Engineer Intern**
+📍 ER Segments Pvt. Ltd. (2026 – Present)
+
+* Worked on real-time security assessments
+* Performed vulnerability analysis
+* Strengthened application security
+
+---
+
+🎯 Goals
+
+* Become a top **Cyber Security Expert**
+* Contribute to **open-source security tools**
+* Achieve advanced certifications (OSCP, CEH Master)
+* Help organizations build secure systems
+
+---
+
+📫 Connect With Me
+
+📧 Email: [karandekaravi@gmail.com](mailto:karandekaravi@gmail.com)
+🔗 LinkedIn: https://www.linkedin.com/in/karandekar-avinash
+
+---
+ ⚡ Fun Fact
+
+I enjoy breaking systems ethically to make them stronger 🔐
+
