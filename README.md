@@ -1,6 +1,6 @@
 👋 Hi, I'm Avinash Karandekar
 
-🚀 **Cyber Security Enthusiast | VAPT | Bug Bounty Hunter | SOC Analyst**
+🚀 **Cyber Security Enthusiast | VAPT | WAPT | C-EH | SOC Analyst**
 
 ---
 
@@ -35,7 +35,8 @@ I’m constantly learning, practicing, and improving my skills in real-world sce
 * Python
 * JavaScript
 * Java
-  🌐 Web Technologies
+
+🌐 Web Technologies
 
 * HTML
 * CSS
