@@ -55,7 +55,9 @@ I’m constantly learning, practicing, and improving my skills in real-world sce
 ---
 
 ## 📜 Certifications
-
+* Certified CRTOM
+* Certified CCEP
+* CISCO-Intro.CS
 * IBM Cyber Security
 * Cybrary Cyber Security
 * HP Certification
